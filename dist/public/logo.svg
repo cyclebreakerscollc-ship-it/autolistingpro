@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Rounded square background typical of iOS icons -->
+  <rect width="200" height="200" rx="45" fill="black" />
+  
+  <!-- Stylized A L P letters and car silhouette -->
+  <g transform="translate(40, 50)">
+    <!-- Car curve -->
+    <path d="M 10 70 Q 20 20, 60 20 L 80 20 Q 110 20, 115 60 L 120 70 Z" fill="none" stroke="white" stroke-width="8" stroke-linejoin="round" />
+    <circle cx="35" cy="80" r="15" fill="white" />
+    <circle cx="95" cy="80" r="15" fill="white" />
+    
+    <!-- Speed lines / abstract ALP representation -->
+    <path d="M -10 30 L 30 30" stroke="url(#grad1)" stroke-width="6" stroke-linecap="round" />
+    <path d="M -20 50 L 15 50" stroke="url(#grad1)" stroke-width="6" stroke-linecap="round" />
+  </g>
+  
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#007AFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#007AFF" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+</svg>
